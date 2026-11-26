@@ -60,7 +60,7 @@ form.addEventListener('submit', async (evento) => {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ usuario, texto }),
-        });
+        }); //Fabrico Pimentel
 
         const dados = await resposta.json();
         if (!resposta.ok) throw new Error(dados.erro ?? 'Erro ao enviar');

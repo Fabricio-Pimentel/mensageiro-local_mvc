@@ -30,7 +30,7 @@ export function criarMensagem(usuario, texto) {
     const tarefa = fila.then(async () => {
         const lista = await lerMensagens();
         const id = lista.reduce((maior, m) => Math.max(maior, Number(m.id) || 0), 0) + 1;
-        const nova = {
+        const nova = { //Fabrico Pimentel
             id,
             usuario: usuario.trim(),
             texto: texto.trim(),

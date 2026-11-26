@@ -19,6 +19,6 @@ app.use(sistemaRoutes);
 app.use(rotasConsulta);
 
 // [SPRINT 01] Mantém a porta e o acesso pela rede local.
-app.listen(PORT, '0.0.0.0', () => {
+app.listen(PORT, '0.0.0.0', () => { 
     console.log(`Servidor em http://localhost:${PORT}`);
 });
